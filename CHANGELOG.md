@@ -28,6 +28,13 @@ All notable changes to Redpool are recorded here. The format follows [Keep a Cha
 - A BMC whose service root reports `"Vendor": null` (allowed by the DMTF schema) no longer answers `404` to every request. The vendor now falls back to the `Oem` key when `Vendor` is null or empty.
 - `$select` now preserves a parent object when a nested property is selected (for example, `Status/Health`), instead of dropping the entire object.
 
+## [0.0.1-rc1] - 2026-12-18
+
+Fork test of the draft release job. Not a real release.
+
+### Changed
+- Pushing a `v*` tag now also creates a draft GitHub release. It holds the changelog section, the digest of each published image, and the `cosign verify` commands.
+
 ## [1.0.0] - 2026-11-25
 
 First public release of Redpool.
