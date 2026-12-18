@@ -4,6 +4,8 @@ All notable changes to Redpool are recorded here. The format follows [Keep a Cha
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-18
+
 ### Changed
 - Pushing a `v*` tag now also creates a draft GitHub release. It holds the changelog section, the digest of each published image, and the `cosign verify` commands. See `docs/RELEASING.md`.
 - A slow or unresponsive BMC no longer delays requests to other BMCs, including cache hits. Requests waiting for a busy BMC no longer hold a worker thread.
