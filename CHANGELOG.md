@@ -4,7 +4,7 @@ All notable changes to Redpool are recorded here. The format follows [Keep a Cha
 
 ## [Unreleased]
 
-## [1.0.1-rc1] - 2026-12-18
+## [1.0.1] - 2026-12-18
 
 ### Changed
 - A slow or unresponsive BMC no longer delays requests to other BMCs, including cache hits. Requests waiting for a busy BMC no longer hold a worker thread.

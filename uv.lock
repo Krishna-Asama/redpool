@@ -1486,7 +1486,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "redpool"
-version = "1.0.1rc1"
+version = "1.0.1"
 source = { editable = "." }
 dependencies = [
     { name = "mitmproxy" },
